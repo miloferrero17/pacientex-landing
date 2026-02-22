@@ -1,4 +1,4 @@
-import { Shield, ArrowRight } from "lucide-react"
+import { Shield, ArrowRight, MonitorSmartphone } from "lucide-react"
 import { Button } from "@/components/ui/button"
 
 export function HeroSection() {
@@ -18,6 +18,11 @@ export function HeroSection() {
           {"PX transforma el caos de mensajes en un flujo ordenado y transaccional. Delegá el triage inicial, automatizá la cobranza y decidí en segundos con el respaldo de la red pediátrica más grande de la región."}
         </p>
 
+        {/* No-phone callout */}
+        <p className="mx-auto mt-4 max-w-xl text-center text-base font-medium text-primary">
+          {"Sin usar tu celular. Todo desde un portal profesional."}
+        </p>
+
         {/* CTA */}
         <div className="mt-10 flex justify-center">
           <Button
@@ -29,8 +34,24 @@ export function HeroSection() {
           </Button>
         </div>
 
-        {/* Sovereignty box */}
-        <div className="mx-auto mt-12 max-w-2xl">
+        {/* Info boxes */}
+        <div className="mx-auto mt-12 flex max-w-2xl flex-col gap-4">
+          {/* No-phone box */}
+          <div className="flex items-start gap-4 rounded-lg border border-primary/20 bg-primary/5 p-5 shadow-sm">
+            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-primary/10">
+              <MonitorSmartphone className="h-5 w-5 text-primary" />
+            </div>
+            <div>
+              <p className="text-sm font-semibold text-foreground">
+                {"Nunca tocás tu celular."}
+              </p>
+              <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
+                {"Las familias escriben por WhatsApp, pero vos nunca abrís WhatsApp. PX recibe, triage y organiza todo automáticamente. Vos solo entrás a tu portal web cuando estás listo para resolver."}
+              </p>
+            </div>
+          </div>
+
+          {/* Sovereignty box */}
           <div className="flex items-start gap-4 rounded-lg border border-border bg-card p-5 shadow-sm">
             <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-primary/10">
               <Shield className="h-5 w-5 text-primary" />

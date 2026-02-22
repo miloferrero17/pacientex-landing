@@ -10,7 +10,7 @@ const steps = [
     number: "01",
     title: "Triage Clínico con Empatía",
     icon: Stethoscope,
-    text: "La familia escribe a cualquier hora porque su hijo tiene fiebre. El sistema detecta automáticamente la gravedad del cuadro.",
+    text: "La familia escribe por WhatsApp a cualquier hora porque su hijo tiene fiebre. El sistema detecta automáticamente la gravedad del cuadro, sin que vos tengas que tocar tu celular.",
     value:
       "Eliminás el abismo de silencio mientras descansás. PX asegura que cada consulta sea atendida de inmediato, filtrando los casos críticos y derivando a los pacientes urgentes a la guardia presencial de forma automática.",
   },
@@ -26,15 +26,15 @@ const steps = [
     number: "03",
     title: "Decisión Médica Optimizada",
     icon: BrainCircuit,
-    text: "Abrís tu portal y recibís un resumen médico estructurado sin audios. Visualizás síntomas, antecedentes y una sugerencia basada en la evidencia empírica de toda la red.",
+    text: "Abrís tu portal web desde la computadora, sin tocar WhatsApp ni tu celular. Recibís un resumen médico estructurado sin audios. Visualizás síntomas, antecedentes y una sugerencia basada en la evidencia empírica de toda la red.",
     value:
-      "Reducción drástica de la carga cognitiva. El sistema te asiste con protocolos validados por miles de colegas mientras mantenés tu autonomía absoluta.",
+      "Reducción drástica de la carga cognitiva. Trabajás desde un entorno profesional, no desde la pantalla del celular. El sistema te asiste con protocolos validados por miles de colegas mientras mantenés tu autonomía absoluta.",
   },
   {
     number: "04",
     title: "Cierre con Respaldo Legal",
     icon: FileCheck2,
-    text: "Validás la respuesta y PX se la envía a la familia vía WhatsApp. El sistema genera automáticamente la receta o derivación con un QR transaccional.",
+    text: "Validás la respuesta desde el portal y PX se la envía a la familia vía WhatsApp automáticamente. El sistema genera la receta o derivación con un QR transaccional. Vos nunca necesitás abrir WhatsApp.",
     value:
       "Todo queda registrado en un log de auditoría inalterable. Tenés trazabilidad total de que la decisión final fue tuya para proteger tu matrícula profesional.",
   },
